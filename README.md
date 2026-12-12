@@ -63,6 +63,23 @@ Mirror-13 spectral reports name three distinct quantities: approximately zero pe
 
 ---
 
+## Gate Zero — latest formal-analysis snapshot (2026-12-10)
+
+A separate Gate Zero author-review package is maintained on the HP workstation:
+- Package version: `0.7.1-draft`; not deposited in Zenodo; no DOI.
+- Lean: `leanprover/lean4:v4.35.0`; Mathlib commit: `56a005855ea17e0b0958f73ec801ae140b0a1679`.
+- 56 project-local Lean modules compiled in dependency order (56/56 exit code 0; zero compiler errors); source scan found no `sorry`, `admit`, `sorryAx`, or custom axiom declarations.
+- VRA-014 formalizes `L'(0, chi_12) = log(2 + sqrt(3))` for the specified real, even, primitive character modulo 12.
+- VRA-015/016 formalize general zero-mean finite-block estimates and uniform block convergence on 1≤σ≤2; VRA-017 proves absolute-convergence block reindexing for σ>1.
+- VRA-018A–D formalize bounded-prefix ordered real Dirichlet convergence for σ>0, quantitative tails, uniform convergence on [δ,∞), continuity and the block interface.
+- VRA-019A/B formalize the complex weight foundation for absolute convergence when Re(s)>1 and finite complex Abel estimates.
+- VRA-019C-B1 formalizes a compact right-half-plane envelope and pointwise variation majorant. VRA-019C-B2/B3 remain open: summability and uniform Cauchy tails, locally uniform convergence, and holomorphy are not proved.
+- No RH/GRH result, physical-field effect, consciousness claim, or independent external review is claimed.
+
+The current status is published in the repository as [Gate Zero page](https://varzin.org/gate-zero.html) and [machine-readable status](https://varzin.org/gate-zero-status.json). The local package ZIP is not yet a public repository artifact; its author-reported SHA-256 is `6f60bae9a949eaa81efeab63da371b537ea1f8c853936cf57daeca0f39b2a3b6`.
+
+---
+
 ## Current evidence categories
 
 | Category | Current interpretation |
