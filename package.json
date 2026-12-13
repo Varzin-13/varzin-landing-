@@ -19,7 +19,7 @@
   "devDependencies": {
     "@axe-core/playwright": "4.11.1",
     "@playwright/test": "1.65.2",
-    "marked": "18.0.13"
+    "marked": "18.4.1"
   },
   "overrides": {
     "playwright-core": "1.65.2"
