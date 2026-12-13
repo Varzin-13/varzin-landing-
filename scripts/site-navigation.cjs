@@ -3,7 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const destinations = [
   ['/field-index.html', 'Research', 'پژوهش'],
-  ['/gate-zero.html', 'Gate Zero', 'گیت صفر'],
+  ['/gate-zero.html', 'Gate Zero', 'گیت صفر', '/fa/gate-zero.html'],
   ['/atlas.html', 'Atlas', 'اطلس'],
   ['/all-dois.html', 'Publications', 'انتشارات'],
   ['/cognitive-captcha.html', 'Products', 'محصولات'],
@@ -13,9 +13,10 @@ const destinations = [
 ];
 
 function headerFor(route, persian = false) {
-  const links = destinations.map(([href, en, fa]) =>
-    `<a href="${href}"${href === route ? ' aria-current="page"' : ''}>${persian ? fa : en}</a>`
-  ).join('');
+  const links = destinations.map(([href, en, fa, faHref]) => {
+    const destination = persian ? (faHref || href) : href;
+    return `<a href="${destination}"${destination === route ? ' aria-current="page"' : ''}>${persian ? fa : en}</a>`;
+  }).join('');
   return `<header class="vr-header" data-shared-navigation>
   <a class="vr-brand" href="${persian ? '/fa/' : '/'}"><span class="vr-mark" aria-hidden="true">V</span>VARZIN<span class="vr-brand-sub">${persian ? 'پژوهش مستقل' : 'Independent research'}</span></a>
   <nav class="vr-desktop" aria-label="${persian ? 'ناوبری پژوهش' : 'Research navigation'}">${links}</nav>

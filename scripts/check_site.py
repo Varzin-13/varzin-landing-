@@ -81,14 +81,16 @@ if 'Sitemap:' not in (root/'robots.txt').read_text(): errors.append('robots.txt:
 # Check the rendered site, including regenerated publication pages, so templates
 # cannot silently reintroduce divergent navigation or raw-document reading links.
 expected_navigation=['/field-index.html','/gate-zero.html','/atlas.html','/all-dois.html','/cognitive-captcha.html','/#reproducibility','/researcher.html','/feedback.html']
+expected_navigation_fa=['/field-index.html','/fa/gate-zero.html','/atlas.html','/all-dois.html','/cognitive-captcha.html','/#reproducibility','/researcher.html','/feedback.html']
 raw_sources={'README.md','VARZIN_preprint_v2.md','VPE001A_protocol_design.md'}
 for file,page in pages.items():
     raw=file.read_text(); r=rel(file)
     header=re.search(r'<header\b[^>]*class="vr-header"[^>]*>([\s\S]*?)</header>',raw)
     if header:
         menus=re.findall(r'<nav\b[^>]*>([\s\S]*?)</nav>',header.group(1))
-        if len(menus)!=2 or any(Page(menu).links!=expected_navigation for menu in menus):
-            errors.append(f'{r}: desktop/mobile primary navigation differs from the shared destinations')
+        expected=expected_navigation_fa if r.startswith('fa/') else expected_navigation
+        if len(menus)!=2 or any(Page(menu).links!=expected for menu in menus):
+            errors.append(f'{r}: desktop/mobile primary navigation differs from the language-specific shared destinations')
     if r not in noindex:
         for url in page.links:
             u=urlsplit(url)
@@ -113,6 +115,14 @@ for label,html in [('index.html',root_html),('fa/index.html',fa_html)]:
     for lang,href in [('en',base+'/'),('fa',base+'/fa/'),('x-default',base+'/')]:
         if f'hreflang="{lang}"' not in html or f'href="{href}"' not in html:
             errors.append(f'{label}: missing hreflang {lang} -> {href}')
+
+# Gate Zero has a dedicated reciprocal English/Persian pair.
+gate_en=(root/'gate-zero.html').read_text() if (root/'gate-zero.html').exists() else ''
+gate_fa=(root/'fa'/'gate-zero.html').read_text() if (root/'fa'/'gate-zero.html').exists() else ''
+for label,html in [('gate-zero.html',gate_en),('fa/gate-zero.html',gate_fa)]:
+    for lang,href in [('en',base+'/gate-zero.html'),('fa',base+'/fa/gate-zero.html'),('x-default',base+'/gate-zero.html')]:
+        if f'hreflang="{lang}"' not in html or f'href="{href}"' not in html:
+            errors.append(f'{label}: missing reciprocal hreflang {lang} -> {href}')
 
 for verification in ['googlea6193a9448130bb8.html','googleaf108ddb056bc0b3.html']:
     vf=root/verification

@@ -17,6 +17,8 @@ const fs = require("node:fs");
     "/researcher.html",
     "/privacy.html",
     "/fa/",
+    "/gate-zero.html",
+    "/fa/gate-zero.html",
     "/luxvar-birth-intro.html",
     "/luxvar-scale-map.html",
     "/cognitive-captcha.html",

@@ -68,15 +68,16 @@ Mirror-13 spectral reports name three distinct quantities: approximately zero pe
 A separate Gate Zero author-review package is maintained on the HP workstation:
 - Package version: `0.7.1-draft`; not deposited in Zenodo; no DOI.
 - Lean: `leanprover/lean4:v4.35.0`; Mathlib commit: `56a005855ea17e0b0958f73ec801ae140b0a1679`.
-- 56 project-local Lean modules compiled in dependency order (56/56 exit code 0; zero compiler errors); source scan found no `sorry`, `admit`, `sorryAx`, or custom axiom declarations.
+- The latest build-order/status/log records report 56 project-local Lean modules compiled in dependency order (56/56 exit code 0; zero compiler errors); the 56-module source scan reports no `sorry`, `admit`, `sorryAx`, or custom axiom declarations. **Verification-scope caveat:** `verification/VERIFICATION_SCOPE.md` still describes an earlier 43-module closure. This inconsistency remains open until the scope document, clean reproduction, and package checksum are reconciled.
 - VRA-014 formalizes `L'(0, chi_12) = log(2 + sqrt(3))` for the specified real, even, primitive character modulo 12.
 - VRA-015/016 formalize general zero-mean finite-block estimates and uniform block convergence on 1≤σ≤2; VRA-017 proves absolute-convergence block reindexing for σ>1.
 - VRA-018A–D formalize bounded-prefix ordered real Dirichlet convergence for σ>0, quantitative tails, uniform convergence on [δ,∞), continuity and the block interface.
 - VRA-019A/B formalize the complex weight foundation for absolute convergence when Re(s)>1 and finite complex Abel estimates.
 - VRA-019C-B1 formalizes a compact right-half-plane envelope and pointwise variation majorant. VRA-019C-B2/B3 remain open: summability and uniform Cauchy tails, locally uniform convergence, and holomorphy are not proved.
+- Separate local workstation reports (not included in public package 0.7.1-draft or its 56-module build list) report: Step 24, the completed functional equation specialized to chi_12; VRA-009B, exact Gauss sum 2√3 and root number 1; and VRA-009C, reflection symmetry of the completed zero set under s↦1−s. Reflection symmetry does not imply that all nontrivial zeros lie on the critical line. These results remain local-only until their source/dependency closure, build logs, and checksums are incorporated and reverified.
 - No RH/GRH result, physical-field effect, consciousness claim, or independent external review is claimed.
 
-The current status is published in the repository as [Gate Zero page](https://varzin.org/gate-zero.html) and [machine-readable status](https://varzin.org/gate-zero-status.json). The local package ZIP is not yet a public repository artifact; its author-reported SHA-256 is `6f60bae9a949eaa81efeab63da371b537ea1f8c853936cf57daeca0f39b2a3b6`.
+The current status is published in the repository as the [Gate Zero page](https://varzin.org/gate-zero.html), its [Persian version](https://varzin.org/fa/gate-zero.html), and the [machine-readable status](https://varzin.org/gate-zero-status.json). The local package ZIP is not yet a public repository artifact; its author-reported SHA-256 is `6f60bae9a949eaa81efeab63da371b537ea1f8c853936cf57daeca0f39b2a3b6`.
 
 ---
 

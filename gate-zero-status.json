@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.2.0",
   "project": "VARZIN — Gate Zero",
   "snapshot_date": "2026-12-10",
   "package_version": "0.7.1-draft",
@@ -14,7 +14,14 @@
     "compiler_errors": 0,
     "all_project_modules_compiled": "PASS",
     "source_scan": "PASS",
-    "forbidden_proof_construct_findings": 0
+    "forbidden_proof_construct_findings": 0,
+    "build_order_modules": 56,
+    "build_log_exit_code_zero_count": 56,
+    "source_scan_modules": 56,
+    "scope_document_modules": 43,
+    "scope_reconciliation": "OPEN_DOCUMENTATION_DISCREPANCY",
+    "scope_reconciliation_note": "VERIFICATION_SCOPE.md still describes a 43-module closure, while LEAN_MODULE_BUILD_ORDER.txt, VRA019CB1_FULL_BUILD_STATUS.txt, pinned_checkout_full_closure_compile.log, and the 2026-12-10 source-scan report describe 56 modules. The latest 56-module build record reports 56 EXIT_CODE=0 and ALL_PROJECT_MODULES_COMPILED=PASS, but the package-level scope narrative has not yet been reconciled and repackaged. Treat 56 as the latest recorded build status, not as resolution of the documentation discrepancy.",
+    "package_reproducibility_boundary": "The package ZIP is not publicly downloadable from this repository; its SHA-256 is author-reported. The 43/56 scope discrepancy remains open pending corrected documentation, clean reproduction, and regenerated checksum."
   },
   "results": [
     {
@@ -80,5 +87,33 @@
     "No claim of local uniform convergence or holomorphy in Re(s)>0.",
     "No external peer review, journal acceptance, or DOI.",
     "No physical, consciousness, quantum, or experimental claim."
-  ]
+  ],
+  "website_reviewed_at": "2026-12-13",
+  "local_only_results": [
+    {
+      "id": "Step24",
+      "date": "2026-12-09",
+      "status": "lean_compiled_local_only",
+      "included_in_public_package": false,
+      "claim": "Specialized completed Dirichlet L-function functional equation for chi_12 and chi12Char_inverse_eq_self; root number remains symbolic at this step.",
+      "scope": "Application of the standard Mathlib completed-L functional-equation theorem to the specified character; not a new general functional equation."
+    },
+    {
+      "id": "VRA-009B",
+      "date": "2026-12-09",
+      "status": "lean_compiled_local_only",
+      "included_in_public_package": false,
+      "claim": "Gauss sum tau(chi_12)=2*sqrt(3) and root number epsilon(chi_12)=1.",
+      "scope": "Character-specific exact Gauss-sum/root-number evaluation; no zero-free or RH/GRH consequence."
+    },
+    {
+      "id": "VRA-009C",
+      "date": "2026-12-09",
+      "status": "lean_compiled_local_only",
+      "included_in_public_package": false,
+      "claim": "Completed-zero reflection symmetry Lambda(s,chi_12)=0 iff Lambda(1-s,chi_12)=0.",
+      "scope": "Reflection symmetry only; does not imply all nontrivial zeros lie on Re(s)=1/2 and does not prove RH/GRH."
+    }
+  ],
+  "local_only_results_boundary": "These modules are not present in the 56-entry LEAN_MODULE_BUILD_ORDER.txt and are not part of public package 0.7.1-draft. Do not merge their status into the public package verification count until source files, dependency closure, build logs, and checksums are intentionally added and reverified."
 }
