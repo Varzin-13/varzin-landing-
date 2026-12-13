@@ -188,7 +188,7 @@
 </section>
 <section class="gz-section">
 <h2>5. Additional local workstation results — not in the public package</h2>
-<p>Three later reports dated 9 December 2026 record further Lean-compiled results on the HP workstation. They are useful extensions, but their modules are not listed in the 56-entry <code>LEAN_MODULE_BUILD_ORDER.txt</code> and they are not included in the public author-review package <code>0.7.1-draft</code>.</p>
+<p>Three earlier reports dated 9 December 2026 record additional Lean-compiled results on the HP workstation. A separate experimental closure dated 13 December 2026 is documented below; it is not part of the 56-module public package. The earlier reports remain useful extensions, but their modules are not listed in the 56-entry <code>LEAN_MODULE_BUILD_ORDER.txt</code> and they are not included in the public author-review package <code>0.7.1-draft</code>.</p>
 <div class="gz-table-scroll" tabindex="0" role="region" aria-label="Gate Zero table; scroll horizontally if needed"><table class="gz-table">
 <thead><tr><th>Local result</th><th>Reported formal result</th><th>Boundary</th></tr></thead>
 <tbody>
@@ -197,6 +197,18 @@
 <tr><td>VRA-009C</td><td>Proves completed-zero reflection symmetry: Λ(s,χ₁₂)=0 iff Λ(1−s,χ₁₂)=0.</td><td class="gz-state">LOCAL / LEAN-COMPILED</td></tr>
 </tbody></table></div>
 <div class="gz-note"><strong>Interpretation boundary:</strong> the functional equation and root number are specialized results for this character, using the standard Mathlib functional-equation theorem plus the reported Gauss-sum evaluation. Zero reflection symmetry means the completed zero set is invariant under s↦1−s. It does <strong>not</strong> prove that all nontrivial zeros lie on Re(s)=1/2, does not prove RH/GRH, and does not establish a zero-free region. These local modules must remain distinct from the 0.7.1-draft public package until their sources, dependency closure, build log, and checksums are deliberately incorporated and verified.</div>
+</section>
+<section class="gz-section">
+<h2>5A. Experimental analytic closure — 13 December 2026 (local only)</h2>
+<p>A separate 15-module experimental Lean closure was compiled in the local research sandbox. It extends the B2/B3 line and specializes the complex ordered-series argument to the period-12 character. Its sources, build outputs, hashes, and report are preserved in a local ZIP archive; the archive has passed a ZIP integrity test and its SHA-256 is <code>d8829a6c374415b59eb2f984ff0243d5de8c5bdde83343e940bd0773501713cf</code>. The archive is not hosted in this repository.</p>
+<div class="gz-table-scroll" tabindex="0" role="region" aria-label="Experimental analytic closure results; scroll horizontally if needed"><table class="gz-table">
+<thead><tr><th>Experimental result</th><th>What the 15-module closure reports</th><th>Status / boundary</th></tr></thead>
+<tbody>
+<tr><td>VRA-019C-B2</td><td>Summability of the majorant <code>2M/(n+1)^(1+δ)</code> for δ&gt;0, an explicit index threshold, and the associated uniform tail estimate.</td><td class="gz-state">COMPILED / EXPERIMENTAL</td></tr>
+<tr><td>VRA-019C-B3</td><td>Decay of the complex exponential weight on compact subsets of Re(s)&gt;0; locally uniform convergence and holomorphy for the ordered complex series under the bounded-partial-sum hypothesis.</td><td class="gz-state">COMPILED / EXPERIMENTAL</td></tr>
+<tr><td>χ₁₂ specialization</td><td>The period-12 character has zero block sum and bounded partial sums (bound 12). The ordered complex χ₁₂ series is shown Cauchy pointwise and uniformly on compact subsets of Re(s)&gt;0, with a holomorphic sum there.</td><td class="gz-state">COMPILED / EXPERIMENTAL</td></tr>
+</tbody></table></div>
+<div class="gz-note"><strong>Strict boundary:</strong> this is a separate local experimental closure, not an update to public package 0.7.1-draft and not a clean rebuild of all 56 official modules. The 15-module closure used the pinned Mathlib checkout and existing cache; a fresh from-source Mathlib build and a clean 56-module rebuild were not completed. The ordered χ₁₂ sum has not yet been identified with Mathlib's standard <code>LSeries</code> / <code>DirichletCharacter.LFunction</code> through the required equality and analytic-uniqueness steps. The sectorial Abel boundary theorem remains open. No RH/GRH or physical, consciousness, quantum, or experimental claim follows.</div>
 </section>
 <section class="gz-section">
 <h2>6. Reproducibility snapshot</h2>
