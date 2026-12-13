@@ -2,57 +2,22 @@ name: Site quality
 
 on:
   pull_request:
-    paths:
-      - ".github/workflows/site-quality.yml"
-      - "**/*.html"
-      - "README.md"
-      - "VARZIN_preprint_v2.md"
-      - "VPE001A_protocol_design.md"
-      - "CITATION.cff"
-      - "assets/**"
-      - "scripts/**"
-      - "package.json"
-      - "package-lock.json"
-      - "seo-meta.config.json"
-      - "inject-seo-meta.js"
-      - "sitemap.xml"
-      - "robots.txt"
-      - "research-outputs.json"
-      - "gate-zero-status.json"
-      - "publications/**"
-      - "main.py"
-      - "requirements.txt"
+    branches: [main]
   push:
     branches: [main]
-    paths:
-      - ".github/workflows/site-quality.yml"
-      - "**/*.html"
-      - "README.md"
-      - "VARZIN_preprint_v2.md"
-      - "VPE001A_protocol_design.md"
-      - "CITATION.cff"
-      - "assets/**"
-      - "scripts/**"
-      - "package.json"
-      - "package-lock.json"
-      - "seo-meta.config.json"
-      - "inject-seo-meta.js"
-      - "sitemap.xml"
-      - "robots.txt"
-      - "research-outputs.json"
-      - "gate-zero-status.json"
-      - "publications/**"
-      - "main.py"
-      - "requirements.txt"
   workflow_dispatch:
 
 permissions:
   contents: read
 
+concurrency:
+  group: site-quality-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   validate:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
