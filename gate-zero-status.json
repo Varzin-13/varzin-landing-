@@ -7,7 +7,7 @@
   "doi": null,
   "lean_toolchain": "leanprover/lean4:v4.35.0",
   "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
-  "package_zip_sha256": "6f60bae9a949eaa81efeab63da371b537ea1f8c853936cf57daeca0f39b2a3b6",
+  "package_zip_sha256": "7ba1b34a8fa5ff38b75cb02417c278f7f9fc74ac49064fe97043fb173a45695d",
   "verification": {
     "project_modules": 56,
     "modules_compiled": 56,
@@ -18,10 +18,11 @@
     "build_order_modules": 56,
     "build_log_exit_code_zero_count": 56,
     "source_scan_modules": 56,
-    "scope_document_modules": 43,
-    "scope_reconciliation": "OPEN_DOCUMENTATION_DISCREPANCY",
-    "scope_reconciliation_note": "VERIFICATION_SCOPE.md still describes a 43-module closure, while LEAN_MODULE_BUILD_ORDER.txt, VRA019CB1_FULL_BUILD_STATUS.txt, pinned_checkout_full_closure_compile.log, and the 2026-12-10 source-scan report describe 56 modules. The latest 56-module build record reports 56 EXIT_CODE=0 and ALL_PROJECT_MODULES_COMPILED=PASS, but the package-level scope narrative has not yet been reconciled and repackaged. Treat 56 as the latest recorded build status, not as resolution of the documentation discrepancy.",
-    "package_reproducibility_boundary": "The package ZIP is not publicly downloadable from this repository; its SHA-256 is author-reported. The 43/56 scope discrepancy remains open pending corrected documentation, clean reproduction, and regenerated checksum."
+    "scope_document_modules": 56,
+    "scope_reconciliation": "RESOLVED_SCOPE_DISTINCTION",
+    "scope_reconciliation_note": "The 43-module count is the historical VRA-014 final-theorem dependency closure. The current expanded package contains 56 project-local modules through VRA-019C-B1. The documented cumulative checkpoints are 43, 47, 48, 52, 53, 54, 55, and 56 modules. The current VERIFICATION_SCOPE.md explicitly distinguishes the historical core closure from the 56-module release inventory. This resolves the documentation scope ambiguity; it does not change any theorem or imply that the open VRA-019C-B2/B3 and sectorial-boundary obligations are complete.",
+    "package_reproducibility_boundary": "A revised package ZIP was generated locally on 2026-12-13 and its SHA-256 recorded here. The ZIP is not publicly downloadable from this repository, so visitors cannot independently hash the same archive bytes from this page. The recorded 56-module full build used the pinned Mathlib checkout and its existing .lake cache; this documentation update did not independently rerun all 56 Lean modules or rebuild Mathlib from source.",
+    "historical_core_closure_modules": 43
   },
   "results": [
     {
