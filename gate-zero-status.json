@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "project": "VARZIN — Gate Zero",
   "snapshot_date": "2026-12-10",
   "package_version": "0.7.1-draft",
@@ -14,7 +14,14 @@
     "compiler_errors": 0,
     "all_project_modules_compiled": "PASS",
     "source_scan": "PASS",
-    "forbidden_proof_construct_findings": 0
+    "forbidden_proof_construct_findings": 0,
+    "build_order_modules": 56,
+    "build_log_exit_code_zero_count": 56,
+    "source_scan_modules": 56,
+    "scope_document_modules": 43,
+    "scope_reconciliation": "OPEN_DOCUMENTATION_DISCREPANCY",
+    "scope_reconciliation_note": "VERIFICATION_SCOPE.md still describes a 43-module closure, while LEAN_MODULE_BUILD_ORDER.txt, VRA019CB1_FULL_BUILD_STATUS.txt, pinned_checkout_full_closure_compile.log, and the 2026-12-10 source-scan report describe 56 modules. The latest 56-module build record reports 56 EXIT_CODE=0 and ALL_PROJECT_MODULES_COMPILED=PASS, but the package-level scope narrative has not yet been reconciled and repackaged. Treat 56 as the latest recorded build status, not as resolution of the documentation discrepancy.",
+    "package_reproducibility_boundary": "The package ZIP is not publicly downloadable from this repository; its SHA-256 is author-reported. The 43/56 scope discrepancy remains open pending corrected documentation, clean reproduction, and regenerated checksum."
   },
   "results": [
     {
@@ -80,5 +87,6 @@
     "No claim of local uniform convergence or holomorphy in Re(s)>0.",
     "No external peer review, journal acceptance, or DOI.",
     "No physical, consciousness, quantum, or experimental claim."
-  ]
+  ],
+  "website_reviewed_at": "2026-12-13"
 }
