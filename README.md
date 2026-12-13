@@ -76,7 +76,7 @@ A separate Gate Zero author-review package is maintained on the HP workstation:
 - VRA-019C-B1 formalizes a compact right-half-plane envelope and pointwise variation majorant. VRA-019C-B2/B3 remain open: summability and uniform Cauchy tails, locally uniform convergence, and holomorphy are not proved.
 - No RH/GRH result, physical-field effect, consciousness claim, or independent external review is claimed.
 
-The current status is published in the repository as [Gate Zero page](https://varzin.org/gate-zero.html) and [machine-readable status](https://varzin.org/gate-zero-status.json). The local package ZIP is not yet a public repository artifact; its author-reported SHA-256 is `6f60bae9a949eaa81efeab63da371b537ea1f8c853936cf57daeca0f39b2a3b6`.
+The current status is published in the repository as the [Gate Zero page](https://varzin.org/gate-zero.html), its [Persian version](https://varzin.org/fa/gate-zero.html), and the [machine-readable status](https://varzin.org/gate-zero-status.json). The local package ZIP is not yet a public repository artifact; its author-reported SHA-256 is `6f60bae9a949eaa81efeab63da371b537ea1f8c853936cf57daeca0f39b2a3b6`.
 
 ---
 
