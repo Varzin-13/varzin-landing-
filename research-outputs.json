@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-13",
   "author": "Reza Nirouyar",
   "orcid": "0009-0000-4690-6842",
   "records": [
@@ -21,8 +21,8 @@
       "license": null,
       "accessRight": "open",
       "zenodoRecordUrl": "https://zenodo.org/records/22101179",
-      "metadataSource": "Zenodo REST API",
-      "metadataVerified": "2026-09-14",
+      "metadataSource": "Zenodo REST API; DataCite API rights cross-check",
+      "metadataVerified": "2026-12-13",
       "varzinRecordUrl": "https://varzin.org/publications/zenodo-22101179.html",
       "keywords": [
         "Large Language Models",
@@ -39,7 +39,7 @@
       "researchQuestion": "How much of the apparent structure recovered by language models reflects morphemic or representational regularity, and how much supports the stronger claim that intended semantic structure has been independently recovered?",
       "contribution": "The record anchors the negative-result side of the VARZIN language-model program: structural regularity can be detectable while stronger semantic interpretations remain unsupported under the tested procedures.",
       "versionNote": "Version v1.0.0 is retained as a fixed, citable public deposit. Later VARZIN pages may refine interpretation, but they do not silently rewrite this versioned record.",
-      "repositoryNote": "The Zenodo REST API description retrieved on 2026-09-14 appears internally inconsistent with this record’s deposited title and references DOI 10.5281/zenodo.22036769. VARZIN therefore does not use that description to characterize this record; the title, DOI, version, date, creator identity, and resource type were verified independently from the record metadata.",
+      "repositoryNote": "The Zenodo REST API was rechecked on 2026-12-13. Its record metadata still has no metadata.license field, and its deposited description remains internally inconsistent with this record’s deposited title and references DOI 10.5281/zenodo.22036769. A same-day DataCite API cross-check lists MIT License and Copyright (c) 2026 Reza Nirouyar (RightsStatements InC/1.0), but no CC BY 4.0 entry. In contrast, the deposited description and README state MIT for code and CC BY 4.0 for text; the archived LICENSE file contains only MIT. The exact file-level scope of CC BY 4.0 is therefore not verified in machine-readable rights metadata, so this registry keeps license=null rather than inferring a single license. The README and CITATION.cff also identify DOI 10.5281/zenodo.22036769 for the software package, distinct from this record’s version-specific DOI 10.5281/zenodo.22101179. The title, DOI, version, date, creator identity, and resource type were independently verified from repository metadata.",
       "peerReviewStatus": "Preprint / repository research record; not treated by VARZIN as peer-reviewed validation.",
       "evidenceStatus": "Direct frozen-model negative result against designed LUXVAR orbit/axis labels.",
       "currentInterpretation": "Under the stated Semantic Starvation protocol, the tested Mistral 7B and Llama 3 8B systems did not recover the designed orbit structure. The result is model- and protocol-scoped; it does not justify a universal claim about all language models.",
@@ -99,7 +99,24 @@
           "url": "https://zenodo.org/api/records/22101179/files/recreate_varzin_package_v2%20%281%29.py/content"
         }
       ],
-      "sourceVerification": "Zenodo REST file inventory and checksums re-verified 2026-09-14; uploaded paper copy exactly matches the public Zenodo PDF."
+      "sourceVerification": "Zenodo REST file inventory and checksums re-verified 2026-09-14; uploaded paper copy exactly matches the public Zenodo PDF.",
+      "rightsCrossCheck": {
+        "source": "DataCite API",
+        "verified": "2026-12-13",
+        "rightsList": [
+          {
+            "rights": "MIT License",
+            "rightsUri": "https://opensource.org/licenses/MIT",
+            "rightsIdentifier": "mit",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Copyright (c) 2026 Reza Nirouyar (RAHTALĒN-13)",
+            "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+          }
+        ],
+        "note": "The deposited description and README state MIT for code and CC BY 4.0 for text, but no CC BY 4.0 entry appears in the DataCite rightsList. The archived LICENSE file is MIT only; exact file-level CC BY scope remains unverified."
+      }
     },
     {
       "id": "zenodo-22679978",
