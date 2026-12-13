@@ -7,7 +7,7 @@
 **Reza Nirouyar**  
 ORCID: 0009-0000-4690-6842  
 Independent Researcher · VARZIN Project  
-contact@varzin.org · varzin.org  
+varzin.research@gmail.com · varzin.org  
 
 **Preprint · Not peer-reviewed · June 2026**
 

@@ -3,7 +3,7 @@
 Canonical site: https://varzin.org/
 Researcher: Reza Nirouyar
 ORCID: https://orcid.org/0009-0000-4690-6842
-Contact: contact@varzin.org
+Contact: varzin.research@gmail.com
 Publication registry: https://varzin.org/all-dois.html
 Machine-readable records: https://varzin.org/research-outputs.json
 Research status: https://varzin.org/field-index.html

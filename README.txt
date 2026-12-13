@@ -28,7 +28,7 @@
   ],
   "contactPoint": {
     "@type": "ContactPoint",
-    "email": "contact@varzin.org",
+    "email": "varzin.research@gmail.com",
     "contactType": "Customer Service"
   }
 }
