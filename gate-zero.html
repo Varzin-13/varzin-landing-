@@ -138,7 +138,7 @@
 <p class="gz-kicker">VARZIN / MATHEMATICAL RESEARCH / GATE ZERO</p>
 <h1>Gate Zero:<br>formal analysis, explicit boundaries.</h1>
 <p class="gz-lead">A separate mathematical workstream documenting Lean-checked results on a Dirichlet L-function modulo 12, general zero-mean block estimates, ordered Dirichlet convergence, and the still-incomplete route toward complex convergence on the open right half-plane.</p>
-<div class="gz-meta"><span class="gz-pill">Package: 0.7.1-draft</span><span class="gz-pill">Snapshot: 10 Dec 2026</span><span class="gz-pill">Lean 4.35.0</span><span class="gz-pill">Mathlib pinned</span><span class="gz-pill">56-module closure: PASS</span></div>
+<div class="gz-meta"><span class="gz-pill">Package: 0.7.1-draft</span><span class="gz-pill">Snapshot: 10 Dec 2026</span><span class="gz-pill">Lean 4.35.0</span><span class="gz-pill">Mathlib pinned</span><span class="gz-pill">56-module build record</span></div>
 <p class="gz-note"><strong>Publication status:</strong> The VRA-014–019C-B1 package is an author-review draft. It has not been deposited in Zenodo, has no DOI, and has no claimed journal acceptance or external peer review. This page is a status record, not a publication announcement.</p>
 </section>
 <section class="gz-section">
@@ -185,7 +185,19 @@
 <p>The 43-module statement is preserved as an earlier verification record; it is not silently rewritten as a 56-module independent rebuild. The public page review date is separate from the scientific package snapshot date.</p>
 </section>
 <section class="gz-section">
-<h2>5. Reproducibility snapshot</h2>
+<h2>5. Additional local workstation results — not in the public package</h2>
+<p>Three later reports dated 9 December 2026 record further Lean-compiled results on the HP workstation. They are useful extensions, but their modules are not listed in the 56-entry <code>LEAN_MODULE_BUILD_ORDER.txt</code> and they are not included in the public author-review package <code>0.7.1-draft</code>.</p>
+<table class="gz-table">
+<thead><tr><th>Local result</th><th>Reported formal result</th><th>Boundary</th></tr></thead>
+<tbody>
+<tr><td>Step 24</td><td>Specializes the completed Dirichlet L-function functional equation to χ₁₂; also proves <code>chi12Char_inverse_eq_self</code>. The specialized equation retains the root number symbolically at this stage.</td><td class="gz-state">LOCAL / LEAN-COMPILED</td></tr>
+<tr><td>VRA-009B</td><td>Evaluates the Gauss sum as τ(χ₁₂)=2√3 and the root number as ε(χ₁₂)=1.</td><td class="gz-state">LOCAL / LEAN-COMPILED</td></tr>
+<tr><td>VRA-009C</td><td>Proves completed-zero reflection symmetry: Λ(s,χ₁₂)=0 iff Λ(1−s,χ₁₂)=0.</td><td class="gz-state">LOCAL / LEAN-COMPILED</td></tr>
+</tbody></table>
+<div class="gz-note"><strong>Interpretation boundary:</strong> the functional equation and root number are specialized results for this character, using the standard Mathlib functional-equation theorem plus the reported Gauss-sum evaluation. Zero reflection symmetry means the completed zero set is invariant under s↦1−s. It does <strong>not</strong> prove that all nontrivial zeros lie on Re(s)=1/2, does not prove RH/GRH, and does not establish a zero-free region. These local modules must remain distinct from the 0.7.1-draft public package until their sources, dependency closure, build log, and checksums are deliberately incorporated and verified.</div>
+</section>
+<section class="gz-section">
+<h2>6. Reproducibility snapshot</h2>
 <table class="gz-table"><tbody>
 <tr><th>Package version</th><td>0.7.1-draft (kept unchanged)</td></tr>
 <tr><th>Snapshot date</th><td>2026-12-10</td></tr>
@@ -199,7 +211,7 @@
 <p>The ZIP checksum above identifies the author-side HP snapshot reported in the local handoff. The source archive itself is not yet attached to this public repository; until it is deposited or otherwise made publicly accessible, visitors cannot independently download that exact package from this page.</p>
 </section>
 <section class="gz-section">
-<h2>6. How Gate Zero fits the wider VARZIN project</h2>
+<h2>7. How Gate Zero fits the wider VARZIN project</h2>
 <p>Gate Zero is a distinct mathematical track. It must not be conflated with the finite-affine/Mirror-13 results, LUXVAR morphology and semantic tests, or AI representation/composition experiments. The result L′(0,χ₁₂) is a precise analytic-number-theory statement; it does not validate symbolic semantics, physical resonance claims, or a consciousness-field model.</p>
 <p class="gz-links"><a href="/fa/gate-zero.html">نسخهٔ فارسی ↗</a><a href="/atlas.html">Research atlas ↗</a><a href="/field-index.html">Evidence index ↗</a><a href="/all-dois.html">Publication registry ↗</a><a href="https://github.com/Varzin-13/varzin-landing-">GitHub repository ↗</a></p>
 </section>
