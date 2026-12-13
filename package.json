@@ -17,7 +17,7 @@
     "navigation:generate": "node scripts/site-navigation.cjs"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.11.1",
+    "@axe-core/playwright": "4.14.1",
     "@playwright/test": "1.65.2",
     "marked": "18.0.13"
   },
