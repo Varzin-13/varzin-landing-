@@ -12,7 +12,7 @@ VARZIN is an independent research project by **Reza Nirouyar** focused on:
 
 Website: https://varzin.org
 ORCID: https://orcid.org/0009-0000-4690-6842
-Contact: contact@varzin.org
+Contact: varzin.research@gmail.com
 
 ---
 
@@ -260,7 +260,7 @@ Independent Researcher — VARZIN Project
 - ORCID: https://orcid.org/0009-0000-4690-6842
 - GitHub: https://github.com/Varzin-13
 - Website: https://varzin.org
-- Contact: contact@varzin.org
+- Contact: varzin.research@gmail.com
 
 ---
 
