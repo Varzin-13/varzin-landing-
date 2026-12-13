@@ -183,8 +183,8 @@
 </section>
 <section class="gz-section">
 <h2>4. Verification-scope reconciliation</h2>
-<div class="gz-note"><strong>Open documentation discrepancy — not a mathematical failure.</strong> The package file <code>verification/VERIFICATION_SCOPE.md</code> still describes a 43-module closure. The later <code>LEAN_MODULE_BUILD_ORDER.txt</code>, <code>VRA019CB1_FULL_BUILD_STATUS.txt</code>, <code>pinned_checkout_full_closure_compile.log</code>, and 56-module source-scan report describe a 56-module package/build. The recorded build log ends with <code>ALL_PROJECT_MODULES_COMPILED=PASS</code>; the source-scan report states 56 modules and zero findings. However, the scope narrative has not yet been reconciled and repackaged against those later records. This page therefore reports the latest 56-module build record while explicitly flagging package-level verification provenance as unresolved. A corrected scope document and regenerated, hash-verified package are still required before deposit.</div>
-<p>The 43-module statement is preserved as an earlier verification record; it is not silently rewritten as a 56-module independent rebuild. The public page review date is separate from the scientific package snapshot date.</p>
+<div class="gz-note"><strong>Scope distinction reconciled — no mathematical contradiction.</strong> The 43-module count is the historical VRA-014 final-theorem dependency closure. The current expanded release contains 56 project-local Lean modules through VRA-019C-B1. The documented cumulative checkpoints are 43 (VRA-014), 47 (VRA-015/VRA-016), 48 (VRA-017), 52 (VRA-018A–D), 53 (VRA-019A), 54 (VRA-019B), 55 (VRA-019C preliminary), and 56 (VRA-019C-B1). The updated <code>verification/VERIFICATION_SCOPE.md</code> now distinguishes these scopes, and a revised ZIP and SHA-256 manifest were generated locally on 13 December 2026. This resolves the documentation ambiguity; it does not imply a fresh independent 56-module rebuild or completion of the open analytic steps.</div>
+<p>The recorded 56-module build log reports 56/56 <code>EXIT_CODE=0</code> and <code>ALL_PROJECT_MODULES_COMPILED=PASS</code>. It used the pinned Mathlib checkout's existing <code>.lake</code> cache. The separate isolated-cache check recompiled the final theorem module while reusing 50 project-local compiled artifacts; it was not a second from-source compilation of all 56 modules. The revised archive remains local to the author's workstation and is not downloadable from this repository.</p>
 </section>
 <section class="gz-section">
 <h2>5. Additional local workstation results — not in the public package</h2>
@@ -205,7 +205,7 @@
 <tr><th>Snapshot date</th><td>2026-12-10</td></tr>
 <tr><th>Lean toolchain</th><td><code>leanprover/lean4:v4.35.0</code></td></tr>
 <tr><th>Mathlib commit</th><td><code>56a005855ea17e0b0958f73ec801ae140b0a1679</code></td></tr>
-<tr><th>SHA-256 of package ZIP</th><td><code>6f60bae9a949eaa81efeab63da371b537ea1f8c853936cf57daeca0f39b2a3b6</code></td></tr>
+<tr><th>SHA-256 of package ZIP</th><td><code>dace701a23fd2272142a02851d375dba23d43aeca88a6d9ec852b9cceadbd803</code></td></tr>
 <tr><th>Build log</th><td><code>verification/pinned_checkout_full_closure_compile.log</code></td></tr>
 <tr><th>Source scan</th><td><code>verification/VRA019CB1_SOURCE_SCAN_2026-12-10.txt</code></td></tr>
 <tr><th>Formalization note</th><td><code>verification/77_VRA019CB1_UNIFORM_VARIATION.md</code></td></tr>
