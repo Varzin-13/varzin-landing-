@@ -22,6 +22,6 @@
     "marked": "18.0.13"
   },
   "overrides": {
-    "playwright-core": "1.58.2"
+    "playwright-core": "1.65.2"
   }
 }
