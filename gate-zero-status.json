@@ -114,7 +114,19 @@
       "included_in_public_package": false,
       "claim": "Completed-zero reflection symmetry Lambda(s,chi_12)=0 iff Lambda(1-s,chi_12)=0.",
       "scope": "Reflection symmetry only; does not imply all nontrivial zeros lie on Re(s)=1/2 and does not prove RH/GRH."
+    },
+    {
+      "id": "VRA-019C-B2-B3-CHI12-EXPERIMENTAL",
+      "date": "2026-12-13",
+      "status": "lean_compiled_local_experimental_closure",
+      "included_in_public_package": false,
+      "module_count": 15,
+      "claim": "Experimental 15-module Lean closure: summability of the B2 majorant; B3 compact-subset decay and locally uniform convergence/holomorphy for the ordered complex Dirichlet series under bounded partial sums; χ12 specialization using period-12 zero-mean blocks and partial-sum bound 12.",
+      "scope": "Local experimental result only. Compiled against the pinned Mathlib checkout with existing cache. Not integrated into the 56-module public package; not a clean rebuild of all 56 official modules. The ordered χ12 sum has not yet been equated to Mathlib LSeries / DirichletCharacter.LFunction via analytic uniqueness. Sectorial Abel boundary theorem remains open.",
+      "archive_zip": "VRA019C_B2_B3_CHI12_ANALYTIC_CLOSURE_2026-12-13.zip",
+      "archive_sha256": "d8829a6c374415b59eb2f984ff0243d5de8c5bdde83343e940bd0773501713cf"
     }
   ],
-  "local_only_results_boundary": "These modules are not present in the 56-entry LEAN_MODULE_BUILD_ORDER.txt and are not part of public package 0.7.1-draft. Do not merge their status into the public package verification count until source files, dependency closure, build logs, and checksums are intentionally added and reverified."
+  "local_only_results_boundary": "These modules are not present in the 56-entry LEAN_MODULE_BUILD_ORDER.txt and are not part of public package 0.7.1-draft. Do not merge their status into the public package verification count until source files, dependency closure, build logs, and checksums are intentionally added and reverified.",
+  "experimental_boundary": "The official public package remains 56 modules through VRA-019C-B1; official B2 and B3 statuses remain open. The 15-module B2/B3/chi12 closure dated 2026-12-13 is a separate local experimental result and must not be added to the official package module count until sources, dependency closure, build logs, and checksums are integrated and reverified."
 }
