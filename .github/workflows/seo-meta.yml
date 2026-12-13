@@ -1,11 +1,8 @@
-name: Update SEO meta tags
-
-# Runs the injector automatically whenever HTML files change, and commits
-# the result back to the branch. Can also be triggered manually from the
-# Actions tab (workflow_dispatch) without needing an HTML file change.
+name: SEO metadata consistency
 
 on:
-  push:
+  pull_request:
+    branches: [main]
     paths:
       - "**/*.html"
       - "README.md"
@@ -18,32 +15,45 @@ on:
       - "scripts/**"
       - "package.json"
       - "package-lock.json"
-      - "scripts/generate-sitemap.cjs"
+      - "sitemap.xml"
+      - "robots.txt"
+  push:
+    branches: [main]
+    paths:
+      - "**/*.html"
+      - "README.md"
+      - "VARZIN_preprint_v2.md"
+      - "VPE001A_protocol_design.md"
+      - "CITATION.cff"
+      - "seo-meta.config.json"
+      - "inject-seo-meta.js"
+      - "research-outputs.json"
+      - "scripts/**"
+      - "package.json"
+      - "package-lock.json"
+      - "sitemap.xml"
+      - "robots.txt"
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
+
+concurrency:
+  group: seo-metadata-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
-  update-meta:
+  verify:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-
       - name: Install document generator
         run: npm ci --ignore-scripts
-
-      - name: Generate research pages and SEO metadata
-        run: npm run site:generate
-
-      - name: Commit changes if any
+      - name: Verify generated research pages and SEO metadata
         run: |
-          git config user.name "seo-meta-bot"
-          git config user.email "actions@github.com"
-          git add -A
-          git diff --cached --quiet || git commit -m "chore: update SEO meta tags [automated]"
-          git push
+          npm run site:generate
+          git diff --exit-code
