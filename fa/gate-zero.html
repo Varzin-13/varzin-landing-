@@ -122,7 +122,9 @@
 .gz-state{font:11px var(--mono,monospace);white-space:nowrap;color:#c5d6b7}
 .gz-note{padding:16px;border:1px solid rgba(200,160,90,.35);background:rgba(200,160,90,.06);line-height:1.9}
 .gz-links a{margin-left:18px}
-@media(max-width:700px){.gz-table{display:block;overflow-x:auto}.gz-table th,.gz-table td{min-width:145px}}
+.gz-table-scroll{overflow-x:auto;max-width:100%}
+.gz-table-scroll:focus-visible{outline:2px solid #9eb48d;outline-offset:3px}
+@media(max-width:700px){.gz-table{min-width:720px}.gz-table th,.gz-table td{min-width:145px}}
 </style>
 </head>
 <body class="vr-document vr-fa">
@@ -149,7 +151,7 @@
 </section>
 <section class="gz-section">
 <h2>۲. دامنهٔ نتایج صوری</h2>
-<table class="gz-table">
+<div class="gz-table-scroll" tabindex="0" role="region" aria-label="جدول گیت صفر؛ برای پیمایش افقی از کلیدهای جهت‌نما استفاده کنید"><table class="gz-table">
 <thead><tr><th>بستهٔ کاری</th><th>محتوای ثبت‌شده</th><th>وضعیت</th></tr></thead>
 <tbody>
 <tr><td>VRA-014</td><td>هویت دقیق مشتق L در صفر برای کاراکتر مشخص χ₁₂.</td><td class="gz-state">صوری‌سازی‌شده</td></tr>
@@ -162,7 +164,7 @@
 <tr><td>VRA-019C-B2</td><td>جمع‌پذیری majorant، آستانهٔ شاخص و کران یکنواخت دنبالهٔ Cauchy.</td><td class="gz-state">باز / گام بعد</td></tr>
 <tr><td>VRA-019C-B3</td><td>همگرایی موضعاً یکنواخت و تمام‌ریختی مجموع مختلط در Re(s)&gt;۰.</td><td class="gz-state">باز</td></tr>
 <tr><td>قضیهٔ مرزی Abel قطاعی</td><td>فرض‌های دقیق ناحیهٔ نزدیک‌شدن و قضیهٔ مرزی مربوط.</td><td class="gz-state">باز / مسیر مستقل</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>گزارش build بسته ۵۶ ماژول را در ترتیب وابستگی ثبت می‌کند؛ ۵۶ فراخوانی Lean با <code>EXIT_CODE=0</code> و بدون خطای کامپایل گزارش شده‌اند. گزارش اسکن ۵۶ منبع نیز صفر مورد از <code>sorry</code>، <code>admit</code>، <code>sorryAx</code> یا تعریف سفارشی axiom ثبت می‌کند.</p>
 </section>
 <section class="gz-section">
@@ -184,24 +186,24 @@
 <section class="gz-section">
 <h2>۵. نتایج تکمیلی محلی — خارج از بستهٔ عمومی</h2>
 <p>سه گزارش بعدی با تاریخ ۹ دسامبر ۲۰۲۶، نتایج بیشتری را به‌عنوان کامپایل‌شده با Lean روی رایانهٔ HP ثبت می‌کنند. این نتایج مهم‌اند، اما ماژول‌هایشان در فهرست ۵۶‌تایی <code>LEAN_MODULE_BUILD_ORDER.txt</code> نیست و در بستهٔ عمومی بازبینی نویسنده با نسخهٔ <code>0.7.1-draft</code> قرار ندارند.</p>
-<table class="gz-table">
+<div class="gz-table-scroll" tabindex="0" role="region" aria-label="جدول گیت صفر؛ برای پیمایش افقی از کلیدهای جهت‌نما استفاده کنید"><table class="gz-table">
 <thead><tr><th>نتیجهٔ محلی</th><th>نتیجهٔ صوری گزارش‌شده</th><th>وضعیت</th></tr></thead>
 <tbody>
 <tr><td>گام ۲۴</td><td>معادلهٔ تابعی تابع L تکمیل‌شده را برای χ₁₂ تخصصی می‌کند و خودمعکوس بودن کاراکتر را نیز اثبات می‌کند. در این مرحله عدد ریشه‌ای هنوز نمادین است.</td><td class="gz-state">محلی / کامپایل Lean</td></tr>
 <tr><td>VRA-009B</td><td>مجموع گاوس را به‌صورت τ(χ₁₂)=2√3 و عدد ریشه‌ای را به‌صورت ε(χ₁₂)=1 ارزیابی می‌کند.</td><td class="gz-state">محلی / کامپایل Lean</td></tr>
 <tr><td>VRA-009C</td><td>تقارن بازتابی صفرهای تابع تکمیل‌شده را ثابت می‌کند: Λ(s,χ₁₂)=0 اگر و تنها اگر Λ(1−s,χ₁₂)=0.</td><td class="gz-state">محلی / کامپایل Lean</td></tr>
-</tbody></table>
+</tbody></table></div>
 <div class="gz-note"><strong>مرز تفسیر:</strong> این نتایج، معادلهٔ تابعی و عدد ریشه‌ای را برای همین کاراکتر مشخص می‌کنند. تقارن بازتابی یعنی مجموعهٔ صفرهای تابع تکمیل‌شده تحت تبدیل s↦1−s ناورداست؛ اما ثابت نمی‌کند همهٔ صفرهای غیر بدیهی روی خط Re(s)=۱/۲ قرار دارند. این نتایج اثبات RH/GRH یا ناحیهٔ عاری از صفر نیستند. تا زمانی که منبع‌ها، وابستگی‌ها، لاگ build و هش‌ها به‌طور مشخص به بسته افزوده و دوباره ممیزی نشوند، باید از بستهٔ عمومی 0.7.1-draft جدا بمانند.</div>
 </section>
 <section class="gz-section">
 <h2>۶. وضعیت بازتولیدپذیری</h2>
-<table class="gz-table"><tbody>
+<div class="gz-table-scroll" tabindex="0" role="region" aria-label="جدول گیت صفر؛ برای پیمایش افقی از کلیدهای جهت‌نما استفاده کنید"><table class="gz-table"><tbody>
 <tr><th>نسخهٔ بسته</th><td>0.7.1-draft</td></tr>
 <tr><th>تاریخ snapshot علمی</th><td>2026-12-10</td></tr>
 <tr><th>Lean</th><td><code>leanprover/lean4:v4.35.0</code></td></tr>
 <tr><th>نسخهٔ Mathlib</th><td><code>56a005855ea17e0b0958f73ec801ae140b0a1679</code></td></tr>
 <tr><th>SHA-256 گزارش‌شده برای ZIP</th><td><code>6f60bae9a949eaa81efeab63da371b537ea1f8c853936cf57daeca0f39b2a3b6</code></td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>این SHA-256 از بستهٔ محلی HP گزارش شده است. فایل ZIP هنوز در این مخزن GitHub به‌صورت عمومی قابل دریافت نیست؛ بنابراین بازدیدکننده نمی‌تواند از همین صفحه همان بایت‌های بسته را دانلود و مستقلاً هش آن را بررسی کند.</p>
 </section>
 <section class="gz-section">
