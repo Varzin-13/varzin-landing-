@@ -180,7 +180,7 @@
 <div class="gz-note"><strong>Interpretation rule:</strong> the 56-module compile pass verifies compilation of the stated project-local Lean modules against the pinned environment. It does not by itself prove the open analytic claims above, independently validate every Mathlib dependency, or constitute external peer review.</div>
 </section>
 <section class="gz-section">
-<h2>4.1 Verification-scope reconciliation</h2>
+<h2>4. Verification-scope reconciliation</h2>
 <div class="gz-note"><strong>Open documentation discrepancy — not a mathematical failure.</strong> The package file <code>verification/VERIFICATION_SCOPE.md</code> still describes a 43-module closure. The later <code>LEAN_MODULE_BUILD_ORDER.txt</code>, <code>VRA019CB1_FULL_BUILD_STATUS.txt</code>, <code>pinned_checkout_full_closure_compile.log</code>, and 56-module source-scan report describe a 56-module package/build. The recorded build log ends with <code>ALL_PROJECT_MODULES_COMPILED=PASS</code>; the source-scan report states 56 modules and zero findings. However, the scope narrative has not yet been reconciled and repackaged against those later records. This page therefore reports the latest 56-module build record while explicitly flagging package-level verification provenance as unresolved. A corrected scope document and regenerated, hash-verified package are still required before deposit.</div>
 <p>The 43-module statement is preserved as an earlier verification record; it is not silently rewritten as a 56-module independent rebuild. The public page review date is separate from the scientific package snapshot date.</p>
 </section>
