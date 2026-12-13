@@ -68,7 +68,7 @@ Mirror-13 spectral reports name three distinct quantities: approximately zero pe
 A separate Gate Zero author-review package is maintained on the HP workstation:
 - Package version: `0.7.1-draft`; not deposited in Zenodo; no DOI.
 - Lean: `leanprover/lean4:v4.35.0`; Mathlib commit: `56a005855ea17e0b0958f73ec801ae140b0a1679`.
-- 56 project-local Lean modules compiled in dependency order (56/56 exit code 0; zero compiler errors); source scan found no `sorry`, `admit`, `sorryAx`, or custom axiom declarations.
+- The latest build-order/status/log records report 56 project-local Lean modules compiled in dependency order (56/56 exit code 0; zero compiler errors); the 56-module source scan reports no `sorry`, `admit`, `sorryAx`, or custom axiom declarations. **Verification-scope caveat:** `verification/VERIFICATION_SCOPE.md` still describes an earlier 43-module closure. This inconsistency remains open until the scope document, clean reproduction, and package checksum are reconciled.
 - VRA-014 formalizes `L'(0, chi_12) = log(2 + sqrt(3))` for the specified real, even, primitive character modulo 12.
 - VRA-015/016 formalize general zero-mean finite-block estimates and uniform block convergence on 1≤σ≤2; VRA-017 proves absolute-convergence block reindexing for σ>1.
 - VRA-018A–D formalize bounded-prefix ordered real Dirichlet convergence for σ>0, quantitative tails, uniform convergence on [δ,∞), continuity and the block interface.
