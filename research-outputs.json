@@ -1,5 +1,5 @@
 {
-  "updated": "2026-09-14",
+  "updated": "2026-12-10",
   "author": "Reza Nirouyar",
   "orcid": "0009-0000-4690-6842",
   "records": [
@@ -737,5 +737,49 @@
       "Group-position classification does not imply systematic composition; composition is evaluated separately.",
       "Generated forms, benchmark examples, and dataset records are not silently relabeled as one enlarged canonical lexicon."
     ]
-  }
+  },
+  "researchTracks": [
+    {
+      "id": "varzin-gate-zero-vra014-019c-b1",
+      "type": "ResearchTrack",
+      "title": "VARZIN Gate Zero — Lean Formal Analysis of a Dirichlet L-Function Modulo 12",
+      "snapshotDate": "2026-12-10",
+      "packageVersion": "0.7.1-draft",
+      "status": "author_review_draft_not_deposited",
+      "doi": null,
+      "url": "https://varzin.org/gate-zero.html",
+      "machineReadableStatus": "https://varzin.org/gate-zero-status.json",
+      "leanToolchain": "leanprover/lean4:v4.35.0",
+      "mathlibCommit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "verification": {
+        "projectModules": 56,
+        "compiled": 56,
+        "compilerErrors": 0,
+        "sourceScan": "PASS",
+        "forbiddenProofConstructFindings": 0
+      },
+      "formalized": [
+        "VRA-014: L'(0, chi_12) = log(2 + sqrt(3)) for the explicitly defined real, even, primitive Dirichlet character modulo 12.",
+        "VRA-015/016: general finite zero-mean block estimates and uniform block convergence on 1 <= sigma <= 2.",
+        "VRA-017: bounded-coefficient block reindexing by absolute convergence for sigma > 1.",
+        "VRA-018A-D: bounded-prefix ordered real Dirichlet convergence for sigma > 0, quantitative tail, uniform convergence on [delta,infinity), continuity and block interface.",
+        "VRA-019A/B: complex Dirichlet weight foundation and finite complex Abel estimates.",
+        "VRA-019C-B1: compact right-half-plane envelope and pointwise discrete-variation majorant."
+      ],
+      "open": [
+        "VRA-019C-B2: summability of the variation majorant, natural-number threshold, and uniform Cauchy-tail estimate.",
+        "VRA-019C-B3: locally uniform convergence and holomorphy of the infinite complex sum on Re(s)>0.",
+        "Sectorial Abel boundary theorem with fully specified approach-region hypotheses."
+      ],
+      "explicitNonClaims": [
+        "No conditional convergence claim throughout Re(s)>0.",
+        "No locally uniform convergence or holomorphy claim on Re(s)>0.",
+        "No Riemann Hypothesis or generalized Riemann hypothesis result.",
+        "No DOI, journal acceptance, or external peer review.",
+        "No physical, quantum, consciousness-field, or experimental claim."
+      ],
+      "packageZipSha256": "6f60bae9a949eaa81efeab63da371b537ea1f8c853936cf57daeca0f39b2a3b6",
+      "packageZipPubliclyAvailable": false
+    }
+  ]
 }

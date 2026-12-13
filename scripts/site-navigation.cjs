@@ -3,6 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const destinations = [
   ['/field-index.html', 'Research', 'پژوهش'],
+  ['/gate-zero.html', 'Gate Zero', 'گیت صفر'],
   ['/atlas.html', 'Atlas', 'اطلس'],
   ['/all-dois.html', 'Publications', 'انتشارات'],
   ['/cognitive-captcha.html', 'Products', 'محصولات'],

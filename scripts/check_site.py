@@ -80,7 +80,7 @@ if 'Sitemap:' not in (root/'robots.txt').read_text(): errors.append('robots.txt:
 
 # Check the rendered site, including regenerated publication pages, so templates
 # cannot silently reintroduce divergent navigation or raw-document reading links.
-expected_navigation=['/field-index.html','/atlas.html','/all-dois.html','/cognitive-captcha.html','/#reproducibility','/researcher.html','/feedback.html']
+expected_navigation=['/field-index.html','/gate-zero.html','/atlas.html','/all-dois.html','/cognitive-captcha.html','/#reproducibility','/researcher.html','/feedback.html']
 raw_sources={'README.md','VARZIN_preprint_v2.md','VPE001A_protocol_design.md'}
 for file,page in pages.items():
     raw=file.read_text(); r=rel(file)

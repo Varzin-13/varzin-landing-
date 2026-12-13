@@ -64,3 +64,17 @@ Prefer narrow statements tied to the tested model, dataset, controls, seeds, dec
 - https://varzin.org/luxvar-preprint.html — Annotated historical local manuscript; DOI/file-version mapping unresolved.
 - https://varzin.org/vpe001a-core30-history.html — Annotated historical Core-30 card-sorting draft; not the later N=59 plan.
 - https://varzin.org/citation.html — Citation guidance and matching CFF/plain-text downloads.
+
+
+## Gate Zero — formal analysis track (snapshot 2026-12-10)
+- Status page: https://varzin.org/gate-zero.html
+- Machine-readable status: https://varzin.org/gate-zero-status.json
+- Package: 0.7.1-draft; author-review draft, not deposited in Zenodo; no DOI.
+- VRA-014: Lean formalization of L'(0, chi_12) = log(2 + sqrt(3)) for the explicitly defined real, even, primitive character modulo 12.
+- VRA-015/016: finite zero-mean weighted-block estimates and uniform block convergence on 1 <= sigma <= 2.
+- VRA-017: absolute-convergence reindexing into consecutive blocks for sigma > 1.
+- VRA-018A-D: bounded-prefix ordered real Dirichlet convergence for sigma > 0, explicit tail bound, uniform convergence on [delta,infinity), continuity and block interface.
+- VRA-019A/B: complex weight foundation and finite complex Abel estimates; absolute convergence is established only for Re(s)>1.
+- VRA-019C-B1: compact envelope and pointwise variation majorant. B2/B3 remain open: majorant summability, uniform Cauchy tail, locally uniform convergence and holomorphy on Re(s)>0 are not proved.
+- Verification snapshot: 56/56 Lean modules compiled; zero compiler errors; source scan found no sorry/admit/sorryAx/custom axiom declarations.
+- Do not infer an RH/GRH result, convergence on all Re(s)>0, holomorphy there, external peer review, or any physical/consciousness claim.
